@@ -1,0 +1,10 @@
+{
+  "description": "Streamline blood donation and request processes with an intuitive platform for users to find and request blood, ensuring timely access to life-saving resources.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
